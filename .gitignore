@@ -1,0 +1,25 @@
+# UE5 Build artifacts
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+
+# Visual Studio
+.vs/
+*.sln
+*.suo
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+
+# JetBrains IDEs
+.idea/
+*.sln.DotSettings.user
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Steam dev file (contains test App ID)
+steam_appid.txt
